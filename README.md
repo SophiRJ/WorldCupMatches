@@ -101,7 +101,7 @@ pieza queda aislada.
 
 ```
 public/
-  data/worldcup_matches.json     Dataset (reemplazable por el oficial)
+  data/worldcup_matches.json     Dataset 
   stadium-bg.png                 Fondo global
   fondo-tarjeta-partido.jpg      Fondo del póster de detalle
 
@@ -113,7 +113,7 @@ src/
     matchesService.ts            getMatches(): fetch del JSON
     normalizeMatch.ts            Saneado de datos crudos (nulos, trim, fechas)
 
-  lib/                           Lógica pura (sin React, testeable)
+  lib/                           Lógica 
     filterMatches.ts             Filtros + búsqueda
     sortMatches.ts               Ordenación
     computeStats.ts              Resumen estadístico
