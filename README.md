@@ -1,5 +1,7 @@
 # FIFA Archive · Explorador del Mundial
 
+**Demo:** [sophirj.github.io/WorldCupMatches](https://sophirj.github.io/WorldCupMatches/)
+
 Aplicación web **estática, sin backend**, para consultar, filtrar y visualizar
 resultados históricos del Mundial de fútbol. Toda la carga y transformación de
 los datos ocurre en el navegador a partir de un fichero JSON.
