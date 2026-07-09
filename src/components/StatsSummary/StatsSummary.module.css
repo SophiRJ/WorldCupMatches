@@ -1,0 +1,65 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(5, 1fr); }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: var(--radius);
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  transition: border-color 0.3s ease;
+}
+.card[data-tone="primary"]:hover { border-color: color-mix(in srgb, var(--primary) 40%, transparent); }
+.card[data-tone="secondary"]:hover { border-color: color-mix(in srgb, var(--secondary) 40%, transparent); }
+
+/* La quinta tarjeta (asistencia) se oculta en móvil, como en el diseño */
+.card:nth-child(5) { display: none; }
+@media (min-width: 768px) { .card:nth-child(5) { display: flex; } }
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.valueRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+.value {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.card[data-tone="primary"] .value { color: var(--primary); }
+.card[data-tone="secondary"] .value { color: var(--secondary); }
+.hint {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.accent {
+  height: 4px;
+  width: 48px;
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: auto;
+}
+.card[data-tone="primary"] .accent { background: color-mix(in srgb, var(--primary) 20%, transparent); }
+.card[data-tone="secondary"] .accent { background: color-mix(in srgb, var(--secondary) 20%, transparent); }
+.accentFill { height: 100%; }
+.card[data-tone="primary"] .accentFill { background: var(--primary); }
+.card[data-tone="secondary"] .accentFill { background: var(--secondary); }

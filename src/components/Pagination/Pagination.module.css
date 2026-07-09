@@ -1,0 +1,42 @@
+.wrap { padding: 0.5rem 0; }
+
+/* Tematizamos los botones de reactstrap para que encajen con el diseño oscuro.
+ */
+.wrap :global(.btn) {
+  --bs-btn-border-radius: var(--radius);
+  font-weight: 600;
+}
+
+/* Botón activo / primario -> menta */
+.wrap :global(.btn-primary) {
+  --bs-btn-bg: var(--primary);
+  --bs-btn-border-color: var(--primary);
+  --bs-btn-color: var(--primary-contrast);
+  --bs-btn-disabled-bg: var(--primary);
+  --bs-btn-disabled-border-color: var(--primary);
+  --bs-btn-disabled-color: var(--primary-contrast);
+  --bs-btn-disabled-opacity: 1;
+}
+
+/* Prev / Next -> superficie del tema */
+.wrap :global(.btn-secondary) {
+  --bs-btn-bg: var(--surface);
+  --bs-btn-border-color: var(--border);
+  --bs-btn-color: var(--text);
+  --bs-btn-hover-bg: var(--surface-variant);
+  --bs-btn-hover-border-color: var(--border);
+  --bs-btn-hover-color: var(--text);
+  --bs-btn-disabled-bg: var(--surface);
+  --bs-btn-disabled-border-color: var(--border);
+  --bs-btn-disabled-color: var(--text-muted);
+}
+
+/* Números no activos -> contorno sutil */
+.wrap :global(.btn-outline-secondary) {
+  --bs-btn-color: var(--text);
+  --bs-btn-border-color: var(--border);
+  --bs-btn-hover-bg: var(--surface-variant);
+  --bs-btn-hover-border-color: var(--border);
+  --bs-btn-hover-color: var(--text);
+  min-width: 38px;
+}

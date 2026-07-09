@@ -1,0 +1,27 @@
+.wrap { position: relative; width: 100%; }
+.icon {
+  position: absolute;
+  left: 0.9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.input {
+  width: 100%;
+  padding: 0.7rem 1rem 0.7rem 2.6rem;
+  border: none;
+  color: var(--text);
+  /* variante por defecto: píldora (cabecera) */
+  border-radius: 999px;
+  background: var(--surface-high);
+}
+.input::placeholder { color: color-mix(in srgb, var(--text-muted) 70%, transparent); }
+.input:focus { outline: none; box-shadow: 0 0 0 2px var(--primary); }
+
+/* variante "field": encaja con los selects del cajón de filtros */
+.field {
+  border-radius: var(--radius);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-low);
+}

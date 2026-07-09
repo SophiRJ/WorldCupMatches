@@ -1,0 +1,1 @@
+export { TeamComparator } from "./TeamComparator";

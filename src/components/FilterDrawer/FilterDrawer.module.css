@@ -1,0 +1,55 @@
+/* Tematizar el Offcanvas de Bootstrap al diseño oscuro */
+.drawer:global(.offcanvas) {
+  background: var(--surface-2);
+  color: var(--text);
+  border-right: 1px solid var(--border);
+  width: 320px;
+}
+.header:global(.offcanvas-header) {
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--secondary);
+}
+.header :global(.btn-close) { filter: invert(1) grayscale(1) brightness(1.8); }
+
+.body { display: flex; flex-direction: column; gap: 1rem; }
+.field { display: flex; flex-direction: column; gap: 0.35rem; }
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-low);
+  color: var(--text);
+}
+.select:focus { outline: none; box-shadow: 0 0 0 2px var(--primary); }
+
+.clear {
+  margin-top: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--secondary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 12px;
+  cursor: pointer;
+}
+.clear:hover { background: var(--surface); }
+.clear .material-symbols-outlined { font-size: 1rem; }

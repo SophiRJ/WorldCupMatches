@@ -1,0 +1,47 @@
+.panel {
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+.scroll { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; }
+
+.table thead tr {
+  background: color-mix(in srgb, var(--surface-highest) 50%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+.table th {
+  padding: 1rem;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.ptsHead { color: var(--primary); background: color-mix(in srgb, var(--primary-container) 25%, transparent); }
+.center { text-align: center; }
+
+.row { border-top: 1px solid rgba(255, 255, 255, 0.05); transition: background 0.15s ease; }
+.row:hover { background: color-mix(in srgb, var(--text) 4%, transparent); }
+.row td { padding: 0.9rem 1rem; white-space: nowrap; }
+
+.pos { font-weight: 700; font-size: 1.05rem; color: var(--text-muted); }
+.team { display: flex; align-items: center; gap: 0.6rem; }
+.teamName { font-weight: 600; color: var(--text); }
+
+.diffPos { color: var(--primary); }
+.diffNeg { color: var(--danger); }
+.pts { font-weight: 700; color: var(--text); background: color-mix(in srgb, var(--primary-container) 10%, transparent); }
+
+/* Podio: borde ámbar a la izquierda con intensidad decreciente */
+.podium1, .podium2, .podium3 { box-shadow: inset 10px 0 20px -12px rgba(255, 185, 95, 0.25); }
+.podium1 { border-left: 4px solid var(--secondary); }
+.podium2 { border-left: 4px solid color-mix(in srgb, var(--secondary) 55%, transparent); }
+.podium3 { border-left: 4px solid color-mix(in srgb, var(--secondary) 30%, transparent); }
+.podium1 .pos { color: var(--secondary); font-size: 1.2rem; }
+.podium1 .pts, .podium2 .pts, .podium3 .pts { color: var(--secondary); }

@@ -1,0 +1,7 @@
+.box {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+}
+.title { font-size: 1.1rem; font-weight: 600; margin: 0; }
+.detail { margin: 0.4rem 0 0; font-size: 0.9rem; }
